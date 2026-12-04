@@ -1,57 +1,20 @@
-
 {
-  "Uq3wYoJs6ma5TtEyXqZ23TvKAkGYYU8Y28eo5infGbW": {
+  "Ghwod3mBPPw6FSTi4ckdAXv2b24iYW4DjUfShcvF1bF6": {
     "side": "BUY",
-    "buyEntryPrice": 0.0001791275567029163,
-    "targetPrice": 0.0001791275567029163,
-    "symbol": "ZCAT",
-    "tokenMint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
-    "poolAddress": "GuPbekwP9MqB23CghhiMQZTaigPdUJooovo1neCErhM8",
-    "createdAt": 1795352922196
-  },
-  "5vQro1dpy1fD6vy93aYydZR9hQ1RjBgetkvw4tbF8cSJ": {
-    "side": "BUY",
-    "buyEntryPrice": 0.00023145831796435833,
-    "targetPrice": 0.00023145831796435833,
-    "symbol": "CATE",
-    "tokenMint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
-    "poolAddress": "qhJ7kLjrE68sbDF11CpwMt3P9rqiwZtretM5ZzeAX6o",
-    "createdAt": 1795352934546
-  },
-  "5b5v3KsGNgvzZp9w46rNrTZFYVHAFsszm87FnFirmaT1": {
-    "side": "SELL",
-    "buyEntryPrice": 0.000340985131481642,
-    "targetPrice": 0.0003601696583408494,
-    "symbol": "neet",
-    "tokenMint": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
-    "poolAddress": "BkocTzcvrhjwy38EYVyvhhVydeyqedasLVCJ8Z2HFyCN",
-    "createdAt": 1795460888211
-  },
-  "FnDFZfd3maUbH5BKJfyDsrm1RrqdBjhyjf9QGnapUzms": {
-    "side": "BUY",
-    "buyEntryPrice": 0.000012859696701979601,
-    "targetPrice": 0.000012859696701979601,
-    "symbol": "NIO",
-    "tokenMint": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
-    "poolAddress": "AsTbb4jVBh1SUEPRHqZ87aM39sdy8DDUZBvCvwBmMyYV",
-    "createdAt": 1795490106113
-  },
-  "59QFZwBuhEn92JkPeySmUM2zx8VG1DyZBZG1qhWGFvRX": {
-    "side": "SELL",
-    "buyEntryPrice": 0.04107643486921593,
-    "targetPrice": 0.04189297474769792,
-    "symbol": "wNEAR",
-    "tokenMint": "3ZLekZYq2qkZiSpnSvabjit34tUkjSwD1JFuW9as9wBG",
-    "poolAddress": "B9kcGT9QgjjVwTbyurvhvNiEFi6aYxupXJBFbvdDRiL9",
-    "createdAt": 1795525758709
-  },
-  "5avx1e8B6dbqj69JHHe5J351J9TXU68edtviA7DkF7Xm": {
-    "side": "SELL",
-    "buyEntryPrice": 0.0002615919711215866,
-    "targetPrice": 0.00030185811238604416,
+    "buyEntryPrice": 0.0002305279575151579,
+    "targetPrice": 0.0002305279575151579,
     "symbol": "TROLL",
     "tokenMint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
     "poolAddress": "Cgnuirsk5dQ9Ka1Grnru7J8YW1sYncYUjiXvYxT7G4iZ",
-    "createdAt": 1795527125488
+    "createdAt": 1796348158083
+  },
+  "ACkJbmiz4EpJarLw1fob7cYXNF5N4TdxYeFZY9udbkei": {
+    "side": "BUY",
+    "buyEntryPrice": 0.0000098702410876769,
+    "targetPrice": 0.0000098702410876769,
+    "symbol": "NIO",
+    "tokenMint": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+    "poolAddress": "AsTbb4jVBh1SUEPRHqZ87aM39sdy8DDUZBvCvwBmMyYV",
+    "createdAt": 1796365766703
   }
 }
