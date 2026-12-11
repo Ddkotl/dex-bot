@@ -1,20 +1,38 @@
 {
-  "Ghwod3mBPPw6FSTi4ckdAXv2b24iYW4DjUfShcvF1bF6": {
+  "H7HMPaV5TNwWmSZDXC4JuHhpseJkHtbWMnteCQKU5WxL": {
     "side": "BUY",
-    "buyEntryPrice": 0.0002305279575151579,
-    "targetPrice": 0.0002305279575151579,
-    "symbol": "TROLL",
-    "tokenMint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
-    "poolAddress": "Cgnuirsk5dQ9Ka1Grnru7J8YW1sYncYUjiXvYxT7G4iZ",
-    "createdAt": 1796348158083
-  },
-  "ACkJbmiz4EpJarLw1fob7cYXNF5N4TdxYeFZY9udbkei": {
-    "side": "BUY",
-    "buyEntryPrice": 0.0000098702410876769,
-    "targetPrice": 0.0000098702410876769,
+    "buyEntryPrice": 0.0000142817722203521,
+    "targetPrice": 0.0000142817722203521,
     "symbol": "NIO",
     "tokenMint": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
     "poolAddress": "AsTbb4jVBh1SUEPRHqZ87aM39sdy8DDUZBvCvwBmMyYV",
-    "createdAt": 1796365766703
+    "createdAt": 1797008530069
+  },
+  "DpKEdGEyMNvAbFWdpfZAE9ezqBkfgK6EpZu5TEfsGxBC": {
+    "side": "BUY",
+    "buyEntryPrice": 0.0001880771367173065,
+    "targetPrice": 0.0001880771367173065,
+    "symbol": "KLED ",
+    "tokenMint": "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm",
+    "poolAddress": "Diy8bJcVUqwEtXaRXBADEKBYSpH8MJNwmJ9vodMsHyKv",
+    "createdAt": 1797008889731
+  },
+  "5ixvN4LLoWsaLmQpFatPXMjrgX13zzgb5HjP8RepcfWn": {
+    "side": "BUY",
+    "buyEntryPrice": 0.0000212116577784227,
+    "targetPrice": 0.0000212116577784227,
+    "symbol": "ZBCN",
+    "tokenMint": "ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU",
+    "poolAddress": "7U8DUKAds4SKeKU9zWNdM6iVXrsLc7fx8VUY5sw2zjWz",
+    "createdAt": 1797009606603
+  },
+  "BXMs8wqMjWXP6Uw42iViZeCRhiVhvPvZj48UdjK8rcLh": {
+    "side": "BUY",
+    "buyEntryPrice": 0.003216496019386879,
+    "targetPrice": 0.003216496019386879,
+    "symbol": "JUP ",
+    "tokenMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "poolAddress": "HdsFGjjY46twFKjqHqUyT2bnRS4XCo1HaExts5CSNprU",
+    "createdAt": 1797010411798
   }
 }
